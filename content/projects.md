@@ -51,6 +51,21 @@ Self-audited: ran an adversarial security review against the codebase and fixed 
 
 ---
 
+## Basalt
+
+A macOS app, built solo in Swift, that watches for Microsoft Teams meetings, records dual-track audio, transcribes it on-device, and writes a speaker-labeled Markdown transcript — no cloud transcription service involved.
+
+- Detects an active meeting via the accessibility tree rather than window titles, since Teams titles calls, Calendar, and Chat identically
+- Captures call audio and local mic as independent tracks via a Core Audio process tap, reconciling them into one transcript after the meeting ends
+- Learns speaker voiceprints from manual corrections, so recurring participants get attributed automatically over time
+- Google Meet support is in active exploration; Teams is the only meeting provider wired in today
+
+**Stack**: Swift, Swift Package Manager, Core Audio process taps, Apple Speech framework, Accessibility API
+
+🔗 [Basalt](https://giorgos4.github.io/basalt-site/)
+
+---
+
 ## adoor
 
 Mobile applications for iOS and Android built with Flutter SDK, backed by a Python API. Integrated ordering, inventory, and CRM with ERP software.
