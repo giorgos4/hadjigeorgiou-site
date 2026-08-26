@@ -11,6 +11,10 @@ draft: false
 
 Leading engineering for AI-powered payment infrastructure. Driving Worldline's MCP (Model Context Protocol) Server on the Global Collect platform — a translation layer between LLMs and payment APIs enabling AI agents to initiate transactions, issue refunds, and manage payment workflows via natural language.
 
+- **People management**: leads 3 cross-functional squads, 24 engineers, all direct reports. Grown the team through 4 hires so far.
+- **Cross-functional influence**: works regularly with product directors, the VP of Product, design, Merchant Implementation, and Sales.
+- **Global reach**: collaborates with colleagues across LatAm and APAC on platform standards and AI tooling adoption, and partners directly with the Databricks team on Databricks Genie, a natural-language semantic layer over payment and operational data.
+
 ### Product Manager, API & Integrations — **Worldline**
 *Feb 2023 – Sep 2025 · 2 yrs 8 mos*
 
