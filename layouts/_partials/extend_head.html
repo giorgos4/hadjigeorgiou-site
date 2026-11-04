@@ -1,0 +1,4 @@
+{{- /* Point agents at llms.txt (the theme already links each page's Markdown rendition) */ -}}
+{{- if .IsHome }}
+<link rel="alternate" type="text/plain" href="{{ "llms.txt" | absURL }}" title="llms.txt">
+{{- end }}

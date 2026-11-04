@@ -2,6 +2,7 @@
 title: "Projects & Talks"
 date: 2026-07-24
 draft: false
+description: "Projects and talks: Worldline MCP Server, Connect API, a Slack-native engineering operations agent, agent-sidecar, Basalt and more."
 ---
 
 ## Worldline MCP Server — Agentic Commerce

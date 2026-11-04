@@ -2,6 +2,7 @@
 title: "Experience"
 date: 2026-07-24
 draft: false
+description: "Career history and education: Engineering Manager and Product Manager at Worldline, adoor, TU Delft and TU Eindhoven."
 ---
 
 ## Work

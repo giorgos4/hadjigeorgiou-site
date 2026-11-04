@@ -2,6 +2,7 @@
 title: "Contact"
 date: 2026-07-24
 draft: false
+description: "Contact details for Georgios Hadjigeorgiou: LinkedIn, email, location (Amsterdam) and professional interests."
 ---
 
 ## Get in Touch

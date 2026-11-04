@@ -93,3 +93,18 @@ menu:
       name: Contact
       url: /contact/
       weight: 30
+
+outputFormats:
+  llms:
+    mediaType: text/plain
+    baseName: llms
+    isPlainText: true
+    notAlternative: true
+  markdown:
+    mediaType: text/markdown
+    baseName: index
+    isPlainText: true
+
+outputs:
+  home: [HTML, RSS, llms]
+  page: [HTML, markdown]
