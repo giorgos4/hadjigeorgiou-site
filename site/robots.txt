@@ -1,0 +1,10 @@
+# Personal site of Georgios Hadjigeorgiou. Everything here is public and
+# intended to be found by search engines, AI assistants and agents.
+# Machine-readable overview: https://georgios.hadjigeorgiou.eu/llms.txt
+# Full content as Markdown:  https://georgios.hadjigeorgiou.eu/index.md
+
+User-agent: *
+Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+
+Sitemap: https://georgios.hadjigeorgiou.eu/sitemap.xml

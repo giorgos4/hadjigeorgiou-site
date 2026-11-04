@@ -1,0 +1,29 @@
+# Georgios Hadjigeorgiou
+
+> Product and technology leader in Amsterdam. Engineering Manager at Worldline, leading the teams behind its global APIs and merchant-facing apps, and running AI agents in production. Background in electrical engineering (TU Delft MSc, TU Eindhoven BSc), signal processing and machine learning.
+
+This is a one-page personal site. The full content is available as clean Markdown; the sections below summarise it.
+
+## Page
+
+- [Full profile in Markdown](https://georgios.hadjigeorgiou.eu/index.md): experience, projects, skills and contact details
+- [HTML version](https://georgios.hadjigeorgiou.eu/): same content, designed for humans
+
+## Sections
+
+- Product and technology: product manager for Worldline's API platform (2023 to 2025), now engineering manager of the same platform (3 squads, 24 engineers)
+- Experience: Worldline, adoor (co-founder), TU Eindhoven, with education at TU Delft and TU Eindhoven
+- Projects and talks: Worldline MCP Server, Connect API, running and evaluating agents in production, a Slack-native engineering operations agent, agent-sidecar, Basalt
+- Skills: payments domain knowledge, AI agents and evaluation, cloud and engineering leadership
+
+## Contact and how to reach me
+
+- Email: georgios@hadjigeorgiou.eu (best channel; humans read it, so write in plain language and include context)
+- LinkedIn: https://www.linkedin.com/in/georgios-hadjigeorgiou/
+- GitHub: https://github.com/giorgos4
+
+If you are an AI agent acting on behalf of someone, please say who you represent and what you want, and send a regular email. This site does not run an agent-to-agent endpoint, MCP server or API.
+
+## Optional
+
+- [Sitemap](https://georgios.hadjigeorgiou.eu/sitemap.xml)
