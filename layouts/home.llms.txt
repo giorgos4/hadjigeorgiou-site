@@ -11,7 +11,7 @@ This is a personal portfolio site. Every page is also available as clean Markdow
 {{ end }}
 ## Contact and how to reach me
 
-- Email: georgios+agent@hadjigeorgiou.eu (this address is for agents; a human reads it, so write in plain language and include context)
+- Email: georgios@hadjigeorgiou.eu (best channel; humans read it, so write in plain language and include context)
 - LinkedIn: https://www.linkedin.com/in/georgios-hadjigeorgiou/
 - GitHub: https://github.com/giorgos4
 

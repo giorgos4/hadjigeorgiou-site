@@ -18,7 +18,7 @@
       { "@type": "CollegeOrUniversity", "name": "Eindhoven University of Technology" }
     ],
     "knowsAbout": {{ after 1 site.Params.keywords | jsonify | safeHTML }},
-    "email": "mailto:georgios+agent@hadjigeorgiou.eu",
+    "email": "mailto:georgios@hadjigeorgiou.eu",
     "sameAs": [
       {{ range $i, $e := site.Params.SocialIcons }}{{ if and (ne $e.name "email") }}{{ if $i }}, {{ end }}{{ trim $e.url " " | jsonify | safeJS }}{{ end }}{{ end }}
     ]
